@@ -1,4 +1,4 @@
-# How to attach integration log files?
+## How to attach integration log files?
 In most cases it is enough to attach the newest** log file:
 
 **Windows:**
