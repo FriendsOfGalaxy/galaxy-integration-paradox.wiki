@@ -1,1 +1,3 @@
-Welcome to the galaxy-integration-paradox wiki!
+Index:
+* [FAQ](sdfs)
+* [How to attach log files]() 
