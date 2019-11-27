@@ -3,8 +3,8 @@ In most cases it is enough to attach one, the newest** log file:
 
 **Windows:**
 
-    %programdata%\GOG.com\Galaxy\logs
-most commonly `C:\\ProgramData\GOG.com\Galaxy\logs\plugin-<plugin_name>-<guid>.log.txt`
+    %programdata%\GOG.com\Galaxy\logs\plugin-<plugin_name>-<guid>.log.txt
+most commonly in `C:\\ProgramData\GOG.com\Galaxy\logs\`
 
 **macOS:**
  
