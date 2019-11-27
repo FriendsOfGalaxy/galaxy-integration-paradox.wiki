@@ -6,6 +6,6 @@
     - search for game name; it should be in `owned_games` list
 - if plugin properly send the game, most probably it is spammed in galaxyDb, so Galaxy ignores it
     - report an issue within Galaxy by clicking cogwheel menu -> Report issue
-    - write the game title and id (seen in plugin logs)
-    - fix is usually shipped up to few weeks
+    - write the game title and its **id** you have seen in plugin logs
+    - fix is usually shipped within a few weeks
 - if you cannot find game title or `owned_games` text at all, please create an issue in this repository
