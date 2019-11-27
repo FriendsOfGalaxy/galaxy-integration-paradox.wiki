@@ -2,7 +2,7 @@
 - restart Galaxy or click "Sync integrations" button in cogwheel menu
 - wait a minute or two
 - check if plugin reports those games to Galaxy
-    - open the newest log file ([check how](https://github.com/FriendsOfGalaxy/galaxy-integration-paradox/wiki/Integration-log-files))
+    - open the newest log file ([check how](https://github.com/FriendsOfGalaxy/galaxy-integration-paradox/wiki/Log-files))
     - search for game name; it should be in `owned_games` list
 - if plugin properly send the game, most probably it is spammed in galaxyDb, so Galaxy ignores it
     - report an issue within Galaxy by clicking cogwheel menu -> Report issue
