@@ -1,5 +1,5 @@
 ## Some games are missing
-- restart Galaxy or click "refresh integrations" button in cogwheel menu
+- restart Galaxy or click "Sync integrations" button in cogwheel menu
 - wait a minute or two
 - check if plugin reports those games to Galaxy
     - open the newest log file ([check how](https://github.com/FriendsOfGalaxy/galaxy-integration-paradox/wiki/Integration-log-files))
