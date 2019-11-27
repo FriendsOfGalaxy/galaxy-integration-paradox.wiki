@@ -10,7 +10,7 @@ most commonly in `C:\\ProgramData\GOG.com\Galaxy\logs\`
  
     /Users/Shared/GOG.com/Galaxy/Logs/plugin-<plugin_name>-<guid>.log.txt
 
-### Before you attach the log, make sure you do all reproduction steps:
+### Make sure you do all reproduction steps just before attaching log file:
 
 - if "install button" doesn't work, click it
 - if it crashes, just attach logs after a crash
