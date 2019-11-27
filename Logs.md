@@ -1,0 +1,20 @@
+# How to attach integration log files?
+In most cases it is enough to attach the newest** log file:
+
+**Windows:**
+
+    %programdata%\GOG.com\Galaxy\logs
+most commonly `C:\\ProgramData\GOG.com\Galaxy\logs\plugin-<plugin_name>-<guid>.log.txt`
+
+**macOS:**
+ 
+    /Users/Shared/GOG.com/Galaxy/Logs/plugin-<plugin_name>-<guid>.log.txt
+
+### Before you attach the log, make sure you do all reproduction steps:
+
+- if "install button" doesn't work, click it
+- if it crashes, just attach logs after a crash
+- if there are problems with achievements or imported games, restart Galaxy, and wait a few minutes
+
+
+\** Logs are rolled. That means your newest plugin actions are written into `plugin-<plugin_name>-<guid>.log.txt`. When its size is about 5Mb, it's renamed to `plugin-<plugin_name>-<guid>.log.1`, `plugin-<plugin_name>-<guid>.log.1` renamed to `plugin-<plugin_name>-<guid>.log.2` ect.
