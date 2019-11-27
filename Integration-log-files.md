@@ -1,5 +1,5 @@
 ## How to attach integration log files?
-In most cases it is enough to attach the newest** log file:
+In most cases it is enough to attach one, the newest** log file:
 
 **Windows:**
 
